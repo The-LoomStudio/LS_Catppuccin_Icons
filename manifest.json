@@ -1,0 +1,35 @@
+{
+  "manifestVersion": 3,
+  "kind": "extension",
+  "id": "official.catppuccin-icons",
+  "version": "1.0.0",
+  "displayName": "Catppuccin 文件树图标",
+  "description": "基于 Catppuccin Mocha 调色板的世界书与工作区文件树图标包，内置中英双语目录语义匹配。",
+  "author": "Loom Studio",
+  "icon": "./icon.png",
+  "tags": [
+    "icons",
+    "appearance",
+    "official"
+  ],
+  "engines": {
+    "studio": "^0.1.0"
+  },
+  "modules": [],
+  "contributes": {
+    "iconPacks": [
+      {
+        "id": "catppuccin-mocha",
+        "label": "Catppuccin Mocha",
+        "description": "柔和暗色系文件夹与文件类型图标，支持角色、世界观、规则、记忆等中英双语目录识别。",
+        "source": "./catppuccin-mocha.icons.json",
+        "previewIcons": [
+          "./svg/folder_character.svg",
+          "./svg/folder_public.svg",
+          "./svg/folder_rules.svg",
+          "./svg/folder_database.svg"
+        ]
+      }
+    ]
+  }
+}

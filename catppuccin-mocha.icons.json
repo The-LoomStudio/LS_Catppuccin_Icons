@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "defaults": {
+    "folder": {
+      "closed": "svg/folder.svg",
+      "open": "svg/folder__open.svg"
+    },
+    "file": "svg/file.svg"
+  },
+  "folders": {
+    "exact": {
+      "/workspace": { "closed": "svg/folder_root.svg", "open": "svg/folder_root__open.svg" },
+      "workspace": { "closed": "svg/folder_root.svg", "open": "svg/folder_root__open.svg" },
+      "characters": { "closed": "svg/folder_character.svg", "open": "svg/folder_character__open.svg" },
+      "character": { "closed": "svg/folder_character.svg", "open": "svg/folder_character__open.svg" },
+      "chars": { "closed": "svg/folder_character.svg", "open": "svg/folder_character__open.svg" },
+      "npcs": { "closed": "svg/folder_character.svg", "open": "svg/folder_character__open.svg" },
+      "npc": { "closed": "svg/folder_character.svg", "open": "svg/folder_character__open.svg" },
+      "cast": { "closed": "svg/folder_character.svg", "open": "svg/folder_character__open.svg" },
+      "角色": { "closed": "svg/folder_character.svg", "open": "svg/folder_character__open.svg" },
+      "人物": { "closed": "svg/folder_character.svg", "open": "svg/folder_character__open.svg" },
+      "角色档案": { "closed": "svg/folder_character.svg", "open": "svg/folder_character__open.svg" },
+      "world": { "closed": "svg/folder_public.svg", "open": "svg/folder_public__open.svg" },
+      "worldbuilding": { "closed": "svg/folder_public.svg", "open": "svg/folder_public__open.svg" },
+      "locations": { "closed": "svg/folder_public.svg", "open": "svg/folder_public__open.svg" },
+      "places": { "closed": "svg/folder_public.svg", "open": "svg/folder_public__open.svg" },
+      "factions": { "closed": "svg/folder_public.svg", "open": "svg/folder_public__open.svg" },
+      "世界观": { "closed": "svg/folder_public.svg", "open": "svg/folder_public__open.svg" },
+      "地理": { "closed": "svg/folder_public.svg", "open": "svg/folder_public__open.svg" },
+      "势力": { "closed": "svg/folder_public.svg", "open": "svg/folder_public__open.svg" },
+      "lore": { "closed": "svg/folder_library.svg", "open": "svg/folder_library__open.svg" },
+      "lorebook": { "closed": "svg/folder_library.svg", "open": "svg/folder_library__open.svg" },
+      "wiki": { "closed": "svg/folder_library.svg", "open": "svg/folder_library__open.svg" },
+      "codex": { "closed": "svg/folder_library.svg", "open": "svg/folder_library__open.svg" },
+      "items": { "closed": "svg/folder_library.svg", "open": "svg/folder_library__open.svg" },
+      "设定": { "closed": "svg/folder_library.svg", "open": "svg/folder_library__open.svg" },
+      "百科": { "closed": "svg/folder_library.svg", "open": "svg/folder_library__open.svg" },
+      "道具": { "closed": "svg/folder_library.svg", "open": "svg/folder_library__open.svg" },
+      "plot": { "closed": "svg/folder_event.svg", "open": "svg/folder_event__open.svg" },
+      "story": { "closed": "svg/folder_event.svg", "open": "svg/folder_event__open.svg" },
+      "events": { "closed": "svg/folder_event.svg", "open": "svg/folder_event__open.svg" },
+      "chapters": { "closed": "svg/folder_event.svg", "open": "svg/folder_event__open.svg" },
+      "timeline": { "closed": "svg/folder_event.svg", "open": "svg/folder_event__open.svg" },
+      "剧情": { "closed": "svg/folder_event.svg", "open": "svg/folder_event__open.svg" },
+      "大纲": { "closed": "svg/folder_event.svg", "open": "svg/folder_event__open.svg" },
+      "事件": { "closed": "svg/folder_event.svg", "open": "svg/folder_event__open.svg" },
+      "伏笔": { "closed": "svg/folder_event.svg", "open": "svg/folder_event__open.svg" },
+      "rules": { "closed": "svg/folder_rules.svg", "open": "svg/folder_rules__open.svg" },
+      "system": { "closed": "svg/folder_rules.svg", "open": "svg/folder_rules__open.svg" },
+      "constraints": { "closed": "svg/folder_rules.svg", "open": "svg/folder_rules__open.svg" },
+      "mechanics": { "closed": "svg/folder_rules.svg", "open": "svg/folder_rules__open.svg" },
+      "规则": { "closed": "svg/folder_rules.svg", "open": "svg/folder_rules__open.svg" },
+      "系统": { "closed": "svg/folder_rules.svg", "open": "svg/folder_rules__open.svg" },
+      "约束": { "closed": "svg/folder_rules.svg", "open": "svg/folder_rules__open.svg" },
+      "style": { "closed": "svg/folder_styles.svg", "open": "svg/folder_styles__open.svg" },
+      "styles": { "closed": "svg/folder_styles.svg", "open": "svg/folder_styles__open.svg" },
+      "writing": { "closed": "svg/folder_styles.svg", "open": "svg/folder_styles__open.svg" },
+      "format": { "closed": "svg/folder_styles.svg", "open": "svg/folder_styles__open.svg" },
+      "文风": { "closed": "svg/folder_styles.svg", "open": "svg/folder_styles__open.svg" },
+      "叙事": { "closed": "svg/folder_styles.svg", "open": "svg/folder_styles__open.svg" },
+      "排版": { "closed": "svg/folder_styles.svg", "open": "svg/folder_styles__open.svg" },
+      "examples": { "closed": "svg/folder_examples.svg", "open": "svg/folder_examples__open.svg" },
+      "samples": { "closed": "svg/folder_examples.svg", "open": "svg/folder_examples__open.svg" },
+      "dialogues": { "closed": "svg/folder_examples.svg", "open": "svg/folder_examples__open.svg" },
+      "示例": { "closed": "svg/folder_examples.svg", "open": "svg/folder_examples__open.svg" },
+      "范例": { "closed": "svg/folder_examples.svg", "open": "svg/folder_examples__open.svg" },
+      "prompt": { "closed": "svg/folder_core.svg", "open": "svg/folder_core__open.svg" },
+      "prompts": { "closed": "svg/folder_core.svg", "open": "svg/folder_core__open.svg" },
+      "core": { "closed": "svg/folder_core.svg", "open": "svg/folder_core__open.svg" },
+      "instructions": { "closed": "svg/folder_core.svg", "open": "svg/folder_core__open.svg" },
+      "提示词": { "closed": "svg/folder_core.svg", "open": "svg/folder_core__open.svg" },
+      "核心": { "closed": "svg/folder_core.svg", "open": "svg/folder_core__open.svg" },
+      "指令": { "closed": "svg/folder_core.svg", "open": "svg/folder_core__open.svg" },
+      "memory": { "closed": "svg/folder_database.svg", "open": "svg/folder_database__open.svg" },
+      "memories": { "closed": "svg/folder_database.svg", "open": "svg/folder_database__open.svg" },
+      "summary": { "closed": "svg/folder_database.svg", "open": "svg/folder_database__open.svg" },
+      "summaries": { "closed": "svg/folder_database.svg", "open": "svg/folder_database__open.svg" },
+      "recap": { "closed": "svg/folder_database.svg", "open": "svg/folder_database__open.svg" },
+      "记忆": { "closed": "svg/folder_database.svg", "open": "svg/folder_database__open.svg" },
+      "总结": { "closed": "svg/folder_database.svg", "open": "svg/folder_database__open.svg" },
+      "回顾": { "closed": "svg/folder_database.svg", "open": "svg/folder_database__open.svg" },
+      "notes": { "closed": "svg/folder_docs.svg", "open": "svg/folder_docs__open.svg" },
+      "drafts": { "closed": "svg/folder_docs.svg", "open": "svg/folder_docs__open.svg" },
+      "docs": { "closed": "svg/folder_docs.svg", "open": "svg/folder_docs__open.svg" },
+      "ideas": { "closed": "svg/folder_docs.svg", "open": "svg/folder_docs__open.svg" },
+      "笔记": { "closed": "svg/folder_docs.svg", "open": "svg/folder_docs__open.svg" },
+      "草稿": { "closed": "svg/folder_docs.svg", "open": "svg/folder_docs__open.svg" },
+      "构思": { "closed": "svg/folder_docs.svg", "open": "svg/folder_docs__open.svg" },
+      "assets": { "closed": "svg/folder_images.svg", "open": "svg/folder_images__open.svg" },
+      "images": { "closed": "svg/folder_images.svg", "open": "svg/folder_images__open.svg" },
+      "media": { "closed": "svg/folder_images.svg", "open": "svg/folder_images__open.svg" },
+      "sprites": { "closed": "svg/folder_images.svg", "open": "svg/folder_images__open.svg" },
+      "avatars": { "closed": "svg/folder_images.svg", "open": "svg/folder_images__open.svg" },
+      "素材": { "closed": "svg/folder_images.svg", "open": "svg/folder_images__open.svg" },
+      "图片": { "closed": "svg/folder_images.svg", "open": "svg/folder_images__open.svg" },
+      "立绘": { "closed": "svg/folder_images.svg", "open": "svg/folder_images__open.svg" },
+      "audio": { "closed": "svg/folder_audio.svg", "open": "svg/folder_audio__open.svg" },
+      "bgm": { "closed": "svg/folder_audio.svg", "open": "svg/folder_audio__open.svg" },
+      "音频": { "closed": "svg/folder_audio.svg", "open": "svg/folder_audio__open.svg" },
+      "音乐": { "closed": "svg/folder_audio.svg", "open": "svg/folder_audio__open.svg" },
+      "video": { "closed": "svg/folder_video.svg", "open": "svg/folder_video__open.svg" },
+      "视频": { "closed": "svg/folder_video.svg", "open": "svg/folder_video__open.svg" },
+      "scripts": { "closed": "svg/folder_scripts.svg", "open": "svg/folder_scripts__open.svg" },
+      "tools": { "closed": "svg/folder_scripts.svg", "open": "svg/folder_scripts__open.svg" },
+      "脚本": { "closed": "svg/folder_scripts.svg", "open": "svg/folder_scripts__open.svg" },
+      "工具": { "closed": "svg/folder_scripts.svg", "open": "svg/folder_scripts__open.svg" },
+      "config": { "closed": "svg/folder_config.svg", "open": "svg/folder_config__open.svg" },
+      "settings": { "closed": "svg/folder_config.svg", "open": "svg/folder_config__open.svg" },
+      "配置": { "closed": "svg/folder_config.svg", "open": "svg/folder_config__open.svg" },
+      "设置": { "closed": "svg/folder_config.svg", "open": "svg/folder_config__open.svg" },
+      "archive": { "closed": "svg/folder_archive.svg", "open": "svg/folder_archive__open.svg" },
+      "backup": { "closed": "svg/folder_archive.svg", "open": "svg/folder_archive__open.svg" },
+      "history": { "closed": "svg/folder_archive.svg", "open": "svg/folder_archive__open.svg" },
+      "归档": { "closed": "svg/folder_archive.svg", "open": "svg/folder_archive__open.svg" },
+      "历史": { "closed": "svg/folder_archive.svg", "open": "svg/folder_archive__open.svg" },
+      "备份": { "closed": "svg/folder_archive.svg", "open": "svg/folder_archive__open.svg" },
+      "templates": { "closed": "svg/folder_templates.svg", "open": "svg/folder_templates__open.svg" },
+      "模板": { "closed": "svg/folder_templates.svg", "open": "svg/folder_templates__open.svg" },
+      "messages": { "closed": "svg/folder_message.svg", "open": "svg/folder_message__open.svg" },
+      "chat": { "closed": "svg/folder_message.svg", "open": "svg/folder_message__open.svg" },
+      "对话": { "closed": "svg/folder_message.svg", "open": "svg/folder_message__open.svg" }
+    },
+    "keywords": [
+      {
+        "keywords": ["角色", "人物", "npc", "人设", "char", "cast"],
+        "closed": "svg/folder_character.svg",
+        "open": "svg/folder_character__open.svg"
+      },
+      {
+        "keywords": ["世界观", "世界", "地理", "地点", "势力", "阵营", "城邦", "world", "location", "faction", "map"],
+        "closed": "svg/folder_public.svg",
+        "open": "svg/folder_public__open.svg"
+      },
+      {
+        "keywords": ["设定", "百科", "词条", "道具", "物品", "装备", "技能", "魔法", "lore", "wiki", "codex", "item"],
+        "closed": "svg/folder_library.svg",
+        "open": "svg/folder_library__open.svg"
+      },
+      {
+        "keywords": ["剧情", "大纲", "事件", "伏笔", "章节", "主线", "支线", "故事", "plot", "story", "event", "chapter", "quest"],
+        "closed": "svg/folder_event.svg",
+        "open": "svg/folder_event__open.svg"
+      },
+      {
+        "keywords": ["规则", "系统", "约束", "机制", "禁令", "判定", "rule", "system", "constraint", "mechanic"],
+        "closed": "svg/folder_rules.svg",
+        "open": "svg/folder_rules__open.svg"
+      },
+      {
+        "keywords": ["文风", "叙事", "排版", "风格", "语气", "描写", "style", "tone", "prose", "format"],
+        "closed": "svg/folder_styles.svg",
+        "open": "svg/folder_styles__open.svg"
+      },
+      {
+        "keywords": ["示例", "范例", "样本", "例句", "example", "sample"],
+        "closed": "svg/folder_examples.svg",
+        "open": "svg/folder_examples__open.svg"
+      },
+      {
+        "keywords": ["提示词", "核心", "指令", "破限", "预设", "prompt", "core", "instruction", "preset"],
+        "closed": "svg/folder_core.svg",
+        "open": "svg/folder_core__open.svg"
+      },
+      {
+        "keywords": ["记忆", "总结", "回顾", "摘要", "日记", "memory", "summary", "recap", "diary"],
+        "closed": "svg/folder_database.svg",
+        "open": "svg/folder_database__open.svg"
+      },
+      {
+        "keywords": ["笔记", "草稿", "构思", "文档", "说明", "概览", "note", "draft", "doc", "overview"],
+        "closed": "svg/folder_docs.svg",
+        "open": "svg/folder_docs__open.svg"
+      },
+      {
+        "keywords": ["音频", "音乐", "音效", "配音", "audio", "bgm", "sound", "voice"],
+        "closed": "svg/folder_audio.svg",
+        "open": "svg/folder_audio__open.svg"
+      },
+      {
+        "keywords": ["视频", "动画", "video", "movie"],
+        "closed": "svg/folder_video.svg",
+        "open": "svg/folder_video__open.svg"
+      },
+      {
+        "keywords": ["素材", "图片", "立绘", "头像", "插画", "壁纸", "资源", "asset", "image", "img", "avatar", "sprite", "media"],
+        "closed": "svg/folder_images.svg",
+        "open": "svg/folder_images__open.svg"
+      },
+      {
+        "keywords": ["配置", "设置", "参数", "config", "setting", "env"],
+        "closed": "svg/folder_config.svg",
+        "open": "svg/folder_config__open.svg"
+      },
+      {
+        "keywords": ["脚本", "工具", "代码", "函数", "正则", "script", "tool", "code", "macro"],
+        "closed": "svg/folder_scripts.svg",
+        "open": "svg/folder_scripts__open.svg"
+      },
+      {
+        "keywords": ["模板", "框架", "template"],
+        "closed": "svg/folder_templates.svg",
+        "open": "svg/folder_templates__open.svg"
+      },
+      {
+        "keywords": ["对话", "聊天", "消息", "开场白", "chat", "message", "dialogue", "greeting"],
+        "closed": "svg/folder_message.svg",
+        "open": "svg/folder_message__open.svg"
+      },
+      {
+        "keywords": ["归档", "历史", "备份", "废弃", "旧版", "archive", "backup", "history", "old", "deprecated"],
+        "closed": "svg/folder_archive.svg",
+        "open": "svg/folder_archive__open.svg"
+      }
+    ]
+  },
+  "files": {
+    "exact": {
+      "memory.md": "svg/readme.svg",
+      "readme.md": "svg/readme.svg"
+    },
+    "extensions": {
+      "md": "svg/markdown.svg",
+      "markdown": "svg/markdown.svg",
+      "mdx": "svg/markdown.svg",
+      "json": "svg/json.svg",
+      "jsonc": "svg/json.svg",
+      "yaml": "svg/yaml.svg",
+      "yml": "svg/yaml.svg",
+      "toml": "svg/toml.svg",
+      "csv": "svg/csv.svg",
+      "tsv": "svg/csv.svg",
+      "xml": "svg/xml.svg",
+      "log": "svg/log.svg",
+      "js": "svg/javascript.svg",
+      "mjs": "svg/javascript.svg",
+      "cjs": "svg/javascript.svg",
+      "jsx": "svg/javascript.svg",
+      "ts": "svg/typescript.svg",
+      "mts": "svg/typescript.svg",
+      "tsx": "svg/typescript.svg",
+      "py": "svg/python.svg",
+      "html": "svg/html.svg",
+      "htm": "svg/html.svg",
+      "css": "svg/css.svg",
+      "scss": "svg/css.svg",
+      "png": "svg/image.svg",
+      "jpg": "svg/image.svg",
+      "jpeg": "svg/image.svg",
+      "webp": "svg/image.svg",
+      "gif": "svg/image.svg",
+      "avif": "svg/image.svg",
+      "svg": "svg/image.svg",
+      "bmp": "svg/image.svg",
+      "mp3": "svg/audio.svg",
+      "wav": "svg/audio.svg",
+      "ogg": "svg/audio.svg",
+      "flac": "svg/audio.svg",
+      "m4a": "svg/audio.svg",
+      "mp4": "svg/video.svg",
+      "webm": "svg/video.svg",
+      "mov": "svg/video.svg",
+      "pdf": "svg/pdf.svg",
+      "zip": "svg/zip.svg",
+      "tar": "svg/zip.svg",
+      "gz": "svg/zip.svg",
+      "7z": "svg/zip.svg"
+    }
+  }
+}
